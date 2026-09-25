@@ -54,6 +54,7 @@ fresh 231-item Jev head-to-head: [JEV_COMPARISON.md](https://github.com/ChenneyZ
 |---|---|
 | **[laya-browser-agent](https://github.com/ChenneyZhuang/laya-browser-agent)** ⭐9 | The browser decision harness — element tables, guards, chunking, `serve` + MCP. PyPI: `laya-browser-agent` |
 | **[laya-computer-use](https://github.com/ChenneyZhuang/laya-computer-use)** | Same decision-model approach for the **desktop**: reads any macOS window's Accessibility tree, a local Laya model picks the control, executes via cua-driver. No screenshots, no vision model, $0 |
+| **[laya-training-log](https://github.com/ChenneyZhuang/laya-training-log)** | **Complete training log** behind v32b — every version, every failure, all scripts. The repo to read if you want to reproduce the result |
 | **[web-search](https://github.com/ChenneyZhuang/web-search)** | Free DuckDuckGo search + content extraction as a pip package — no API key |
 | **[au-live-globe](https://github.com/ChenneyZhuang/au-live-globe)** | 🌏 Live Australia on a 3D globe — real-time bushfires, earthquakes, flights, ships. Keyless / zero-cost (Vue + Cesium) |
 | **[agent-skills-cn](https://github.com/ChenneyZhuang/agent-skills-cn)** | Bilingual (EN/CN) battle-tested agent skills as open SKILL.md files |
